@@ -1,0 +1,1 @@
+{"pages":4096,"capacity":512,"page_size":4096,"local_ns":100,"remote_ns":300,"bandwidth_gbps":10,"fixed_ns":100,"threshold":4,"window":1000,"margin":1.2,"cooldown":1000}
